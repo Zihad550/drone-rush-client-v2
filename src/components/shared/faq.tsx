@@ -111,6 +111,7 @@ function FAQ({
               {variant === "patterned" && (
                 <div className="absolute inset-0 opacity-5">
                   <svg
+                    aria-hidden="true"
                     width="100%"
                     height="100%"
                     className="h-full w-full"

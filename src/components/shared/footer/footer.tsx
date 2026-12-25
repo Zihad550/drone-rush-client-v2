@@ -1,5 +1,6 @@
-import { Facebook, Instagram, Mail, Phone, Twitter } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import Link from "next/link";
+import { Facebook, Instagram, Twitter } from "@/components/shared/brand-icons";
 import SectionContainer from "../SectionContainer";
 import Address from "./address";
 import FooterNav from "./footer-nav";

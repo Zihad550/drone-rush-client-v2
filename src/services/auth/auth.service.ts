@@ -1,5 +1,5 @@
 "use server";
-import { parse as parseCookie } from "cookie";
+import { parseCookie } from "cookie";
 import { serverFetch } from "@/lib/server-fetch";
 import { zodValidator } from "@/lib/zod-validator";
 import {

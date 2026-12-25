@@ -1,5 +1,6 @@
-import { Code, Facebook, Linkedin, Twitter } from "lucide-react";
+import { Code } from "lucide-react";
 import Link from "next/link";
+import { Facebook, Linkedin, Twitter } from "@/components/shared/brand-icons";
 
 const members = [
   {
@@ -58,9 +59,9 @@ export default function OurTeam() {
       </div>
 
       <div className="grid grid-cols-1 gap-[22px] sm:grid-cols-2 lg:grid-cols-4">
-        {members.map((member, i) => (
+        {members.map((member) => (
           <div
-            key={`${member.role}-${i}`}
+            key={member.role}
             className="rounded-[13px] border border-dr-bd-1 bg-dr-surface p-[26px] text-center"
           >
             {/* Initials avatar with blue ring */}

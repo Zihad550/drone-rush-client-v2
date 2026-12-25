@@ -18,12 +18,7 @@ import type { TOrderStatus } from "@/types/order.type";
 import UpdateStatusModal from "./UpdateStatusModal";
 
 type OrderFilter =
-  | "All"
-  | "Pending"
-  | "Active"
-  | "Completed"
-  | "Cancelled"
-  | "Failed";
+  "All" | "Pending" | "Active" | "Completed" | "Cancelled" | "Failed";
 
 const FILTER_GROUPS: Record<Exclude<OrderFilter, "All">, TOrderStatus[]> = {
   Pending: ["PENDING"],

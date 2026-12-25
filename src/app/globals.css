@@ -274,7 +274,8 @@
       circle at 6% 108%,
       rgba(47, 107, 255, 0.06),
       transparent 42%
-    ), #f5f2f7;
+    ),
+    #f5f2f7;
 }
 
 :root.dark .dr-ambient-glow {

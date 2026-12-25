@@ -20,41 +20,49 @@ A modern e-commerce platform for buying and selling drones, built with Next.js.
 ## Technology Stack
 
 ### Frontend
+
 - Next.js 16
 - React 19
 - TypeScript
 
 ### Styling & UI
+
 - Tailwind CSS
 - Radix UI
 - Lucide React
 
 ### State & Auth
+
 - JWT for authentication
 - Context API for cart, wishlist, auth
 
 ### Data & Charts
+
 - Chart.js
 - React Chart.js
 
 ### Utilities
+
 - Zod for validation
 - Swiper for carousels
 - Sonner for notifications
 
 ### Build & Lint
+
 - Biome
 - PostCSS
 
 ## Setup Instructions
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/Zihad550/drone-rush-client-v2
    cd drone-rush-client-v2
    ```
 
 2. Install dependencies:
+
    ```bash
    pnpm install
    ```
@@ -62,6 +70,7 @@ A modern e-commerce platform for buying and selling drones, built with Next.js.
 3. Ensure the backend server is running on port 5000 (API at http://localhost:5000/api/v1).
 
 4. Start the development server:
+
    ```bash
    pnpm dev
    ```
@@ -81,4 +90,5 @@ A modern e-commerce platform for buying and selling drones, built with Next.js.
 6. View analytics, reviews, and contact support.
 
 ## Submit a pull request
+
 If you'd like to contribute, please fork the repository and submit a pull request.
